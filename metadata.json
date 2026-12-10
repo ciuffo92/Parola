@@ -1,0 +1,6 @@
+{
+  "name": "Parola — Italienisch lernen",
+  "description": "Interaktive Italienisch-Lern-App für Deutschsprachige: Verben im Presente und Passato, bebilderte Vokabeln, Übungen und tägliche Erinnerungen für das iPhone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

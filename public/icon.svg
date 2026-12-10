@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1D4ED8"/>
+  <rect x="112" y="106" width="288" height="300" rx="28" fill="#F8FAFC"/>
+  <rect x="148" y="106" width="16" height="300" fill="#E2E8F0"/>
+  <rect x="210" y="156" width="44" height="14" rx="7" fill="#059669"/>
+  <rect x="262" y="156" width="44" height="14" rx="7" fill="#E2E8F0"/>
+  <rect x="314" y="156" width="44" height="14" rx="7" fill="#DC2626"/>
+  <text x="278" y="305" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="148" fill="#0F172A">P</text>
+</svg>
