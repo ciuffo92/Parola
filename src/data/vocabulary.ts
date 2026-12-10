@@ -6,7 +6,7 @@ export const VOCAB_DECKS: VocabDeck[] = [
     titleDe: 'Café & Küche',
     titleIt: 'Al bar e in cucina',
     subtitleDe: 'Frühstück, Getränke & Restaurant-Basics',
-    imageUrl: '/src/assets/images/vocab_caffe_cucina_1796914789874.jpg',
+    imageUrl: './src/assets/images/vocab_caffe_cucina_1796914789874.jpg',
     levelFocus: 'level1',
   },
   {
@@ -14,7 +14,7 @@ export const VOCAB_DECKS: VocabDeck[] = [
     titleDe: 'Stadt & Reisen',
     titleIt: 'In città e in viaggio',
     subtitleDe: 'Unterwegs, Bahnhof, Wegbeschreibung & Tickets',
-    imageUrl: '/src/assets/images/vocab_citta_viaggio_1796914790999.jpg',
+    imageUrl: './src/assets/images/vocab_citta_viaggio_1796914790999.jpg',
     levelFocus: 'level1',
   },
   {
@@ -22,7 +22,7 @@ export const VOCAB_DECKS: VocabDeck[] = [
     titleDe: 'Zuhause & Alltag',
     titleIt: 'Casa e vita quotidiana',
     subtitleDe: 'Wohnung, Dinge des Alltags & Tagesablauf',
-    imageUrl: '/src/assets/images/vocab_casa_quotidiano_1796914791176.jpg',
+    imageUrl: './src/assets/images/vocab_casa_quotidiano_1796914791176.jpg',
     levelFocus: 'level1',
   },
   {
@@ -30,7 +30,7 @@ export const VOCAB_DECKS: VocabDeck[] = [
     titleDe: 'Markt & Einkaufen',
     titleIt: 'Al mercato',
     subtitleDe: 'Frische Zutaten, Zahlen & Mengen',
-    imageUrl: '/src/assets/images/vocab_mercato_spesa_1796914791449.jpg',
+    imageUrl: './src/assets/images/vocab_mercato_spesa_1796914791449.jpg',
     levelFocus: 'level1',
   },
   {
@@ -38,7 +38,7 @@ export const VOCAB_DECKS: VocabDeck[] = [
     titleDe: 'Natur, Wetter & Zeit',
     titleIt: 'Natura, meteo e tempo',
     subtitleDe: 'Landschaft, Jahreszeiten & Zeitausdrücke für die Vergangenheit',
-    imageUrl: '/src/assets/images/vocab_natura_tempo_1796914791044.jpg',
+    imageUrl: './src/assets/images/vocab_natura_tempo_1796914791044.jpg',
     levelFocus: 'level2',
   },
   {
@@ -46,7 +46,7 @@ export const VOCAB_DECKS: VocabDeck[] = [
     titleDe: 'Gefühle & Erzählen',
     titleIt: 'Emozioni e racconti',
     subtitleDe: 'Adjektive, Erinnerungen & Übergänge für das Passato',
-    imageUrl: '/src/assets/images/hero_italia_studio_1796914790428.jpg',
+    imageUrl: './src/assets/images/hero_italia_studio_1796914790428.jpg',
     levelFocus: 'level2',
   },
 ];

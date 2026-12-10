@@ -33,8 +33,8 @@ export async function showItalianReminderNotification(
       if (reg && 'showNotification' in reg) {
         await reg.showNotification(title, {
           body,
-          icon: '/pwa-192x192.png',
-          badge: '/pwa-192x192.png',
+          icon: './pwa-192x192.png',
+          badge: './pwa-192x192.png',
           tag: 'parola-daily-reminder',
         });
         return true;
@@ -42,7 +42,7 @@ export async function showItalianReminderNotification(
     }
     new Notification(title, {
       body,
-      icon: '/pwa-192x192.png',
+      icon: './pwa-192x192.png',
     });
     return true;
   } catch {

@@ -132,7 +132,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
         <div className="relative overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 lg:col-span-7 flex flex-col justify-end min-h-[250px] sm:min-h-[290px]">
           {!heroImgError ? (
             <img
-              src="/src/assets/images/vocab_natura_tempo_1796914791044.jpg"
+              src="./src/assets/images/vocab_natura_tempo_1796914791044.jpg"
               alt="Italienische Küstenlandschaft im Tageslicht"
               referrerPolicy="no-referrer"
               onError={() => setHeroImgError(true)}
