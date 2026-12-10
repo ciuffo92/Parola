@@ -23,6 +23,40 @@
   <body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      (function () {
+        var bootError = null;
+        window.addEventListener('error', function (e) {
+          if (!bootError && e && e.message) bootError = e.message;
+        });
+        window.addEventListener('unhandledrejection', function (e) {
+          if (!bootError && e && e.reason) {
+            bootError = e.reason.message || String(e.reason);
+          }
+        });
+        window.setTimeout(function () {
+          var root = document.getElementById('root');
+          if (!root || root.childNodes.length > 0) return;
+          var isGithub = location.hostname.indexOf('github.io') !== -1;
+          root.innerHTML =
+            '<div style="max-width:460px;margin:48px auto;padding:24px;font-family:system-ui,sans-serif;background:#fff;border:1px solid #e2e8f0;border-radius:16px;color:#0f172a">' +
+            '<h2 style="margin:0 0 8px;font-size:18px;font-weight:600">Parola non si è avviata</h2>' +
+            '<p style="margin:0 0 12px;font-size:14px;line-height:1.5;color:#475569">' +
+            (isGithub
+              ? 'Su GitHub Pages devi pubblicare la build di Vite tramite <strong>GitHub Actions</strong> (Settings → Pages → Source: <strong>GitHub Actions</strong>), non il branch sorgente con <code>/src/main.tsx</code>.'
+              : 'Lo script di avvio non è stato caricato correttamente.') +
+            '</p>' +
+            (bootError
+              ? '<pre style="margin:0;padding:10px;background:#f8fafc;border-radius:8px;font-size:12px;overflow:auto;color:#b91c1c"></pre>'
+              : '') +
+            '</div>';
+          if (bootError) {
+            var pre = root.querySelector('pre');
+            if (pre) pre.textContent = bootError;
+          }
+        }, 2500);
+      })();
+    </script>
   </body>
 </html>
 
